@@ -1,8 +1,8 @@
 # 💫 About Me:
-🔭 I’m currently working on improving my software skills by developing the website for my online VTC.<br>
-👯 I’m looking to collaborate on companies for an internship.<br>
+🔭 I’m currently working on building my own server at home, and developing a dashboard for it. While learning Docker, deployments, and much more.<br>
+👯 I’m looking to collaborate with companies for an internship.<br>
 🤝 I’m looking for help with managing and hosting websites on my own.<br>
-🌱 I’m currently learning React Typescript, and React Native.<br>
+🌱 I’m currently learning Docker, Vue, and server management.<br>
 💬 Ask me about all the projects I have done.<br>
 ⚡ Fun fact, the SHIFT key is named SHIFT. Because on typewriters, the SHIFT key shifts the case stamp to capital letters.
 
